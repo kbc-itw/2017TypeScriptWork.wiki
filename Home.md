@@ -22,3 +22,7 @@
 + TypeScript
 + NodeJS + Express 4.x
 
+### サーバスケルトン
+
+おれは親切なのでサーバのスケルトンを用意してやった
+![スケルトン](wiki/hitokotoMemo.zip)
