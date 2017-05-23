@@ -25,4 +25,4 @@
 ### サーバスケルトン
 
 おれは親切なのでサーバのスケルトンを用意してやった
-![スケルトン](wiki/hitokotoMemo.zip)
+[スケルトン](wiki/hitokotoMemo.zip)
